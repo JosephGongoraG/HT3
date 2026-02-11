@@ -1,5 +1,5 @@
 package sort;
-
+//Simple merge sort
 public class MergeSort<T extends Comparable<T>> implements SortAlgorithm<T> {
 
     @Override

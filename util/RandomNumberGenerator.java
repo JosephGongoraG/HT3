@@ -2,7 +2,7 @@ package util;
 
 import java.io.*;
 import java.util.Random;
-
+//Creates a text file with numbers in a random order
 public class RandomNumberGenerator {
 
     private static final String FILE_NAME = "numbers.txt";

@@ -1,7 +1,7 @@
 package sort;
 
 import java.util.*;
-
+//I decided on a block sort as my separate sorting algorithm.
 public class BlockSort<T extends Comparable<T>> implements SortAlgorithm<T> {
 
     @Override

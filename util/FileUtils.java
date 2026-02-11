@@ -2,7 +2,7 @@ package util;
 
 import java.io.*;
 import java.util.*;
-
+//Reads the file created by the random number generator
 public class FileUtils {
 
     public static Integer[] readNumbers(String fileName) throws IOException {

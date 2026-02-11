@@ -1,5 +1,5 @@
 package sort;
-
+//Quick sort
 public class QuickSort<T extends Comparable<T>> implements SortAlgorithm<T> {
 
     @Override
