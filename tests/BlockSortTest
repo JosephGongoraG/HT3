@@ -1,0 +1,41 @@
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+import sort.BlockSort;
+
+class BlockSortTest {
+
+    @Test
+    void testUnsortedArray() {
+        Integer[] data = {12, 4, 7, 3, 15};
+        new BlockSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{3, 4, 7, 12, 15}, data);
+    }
+
+    @Test
+    void testAlreadySorted() {
+        Integer[] data = {1, 2, 3, 4};
+        new BlockSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{1, 2, 3, 4}, data);
+    }
+
+    @Test
+    void testReverseOrder() {
+        Integer[] data = {5, 4, 3, 2, 1};
+        new BlockSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{1, 2, 3, 4, 5}, data);
+    }
+
+    @Test
+    void testSingleElement() {
+        Integer[] data = {42};
+        new BlockSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{42}, data);
+    }
+
+    @Test
+    void testEmptyArray() {
+        Integer[] data = {};
+        new BlockSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{}, data);
+    }
+}

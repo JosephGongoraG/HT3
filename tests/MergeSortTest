@@ -1,0 +1,41 @@
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+import sort.MergeSort;
+
+class MergeSortTest {
+
+    @Test
+    void testUnsortedArray() {
+        Integer[] data = {9, 4, 6, 2, 7};
+        new MergeSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{2, 4, 6, 7, 9}, data);
+    }
+
+    @Test
+    void testAlreadySorted() {
+        Integer[] data = {1, 2, 3, 4};
+        new MergeSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{1, 2, 3, 4}, data);
+    }
+
+    @Test
+    void testReverseOrder() {
+        Integer[] data = {5, 4, 3, 2, 1};
+        new MergeSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{1, 2, 3, 4, 5}, data);
+    }
+
+    @Test
+    void testSingleElement() {
+        Integer[] data = {10};
+        new MergeSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{10}, data);
+    }
+
+    @Test
+    void testEmptyArray() {
+        Integer[] data = {};
+        new MergeSort<Integer>().sort(data);
+        assertArrayEquals(new Integer[]{}, data);
+    }
+}

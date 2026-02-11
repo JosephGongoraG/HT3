@@ -1,0 +1,41 @@
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+import sort.RadixSort;
+
+class RadixSortTest {
+
+    @Test
+    void testUnsortedArray() {
+        Integer[] data = {170, 45, 75, 90, 802, 24, 2, 66};
+        new RadixSort().sort(data);
+        assertArrayEquals(new Integer[]{2, 24, 45, 66, 75, 90, 170, 802}, data);
+    }
+
+    @Test
+    void testAlreadySorted() {
+        Integer[] data = {1, 2, 3, 4};
+        new RadixSort().sort(data);
+        assertArrayEquals(new Integer[]{1, 2, 3, 4}, data);
+    }
+
+    @Test
+    void testReverseOrder() {
+        Integer[] data = {5, 4, 3, 2, 1};
+        new RadixSort().sort(data);
+        assertArrayEquals(new Integer[]{1, 2, 3, 4, 5}, data);
+    }
+
+    @Test
+    void testSingleElement() {
+        Integer[] data = {10};
+        new RadixSort().sort(data);
+        assertArrayEquals(new Integer[]{10}, data);
+    }
+
+    @Test
+    void testEmptyArray() {
+        Integer[] data = {};
+        new RadixSort().sort(data);
+        assertArrayEquals(new Integer[]{}, data);
+    }
+}
